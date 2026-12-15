@@ -1,0 +1,61 @@
+object Form1: TForm1
+  Left = 661
+  Height = 688
+  Top = 176
+  Width = 925
+  ClientHeight = 688
+  ClientWidth = 925
+  DesignTimePPI = 120
+  Position = poScreenCenter
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
+  object Button1: TButton
+    Left = 20
+    Height = 40
+    Top = 20
+    Width = 150
+    Caption = 'Тетраэдр'
+    TabOrder = 0
+    OnClick = Button1Click
+  end
+  object Button2: TButton
+    Left = 185
+    Height = 40
+    Top = 20
+    Width = 150
+    Caption = 'Октаэдр'
+    TabOrder = 1
+    OnClick = Button2Click
+  end
+  object RadioGroup1: TRadioGroup
+    Left = 356
+    Height = 72
+    Top = 4
+    Width = 519
+    AutoFill = True
+    Caption = 'Проекция'
+    ChildSizing.LeftRightSpacing = 6
+    ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+    ChildSizing.EnlargeVertical = crsHomogenousChildResize
+    ChildSizing.ShrinkHorizontal = crsScaleChilds
+    ChildSizing.ShrinkVertical = crsScaleChilds
+    ChildSizing.Layout = cclLeftToRightThenTopToBottom
+    ChildSizing.ControlsPerLine = 2
+    ClientHeight = 47
+    ClientWidth = 515
+    Columns = 2
+    ItemIndex = 0
+    Items.Strings = (
+      'Ортогональная'
+      'Центральная'
+    )
+    TabOrder = 2
+    OnClick = RadioGroup1Click
+  end
+  object Image1: TImage
+    Left = 20
+    Height = 575
+    Top = 94
+    Width = 885
+  end
+end

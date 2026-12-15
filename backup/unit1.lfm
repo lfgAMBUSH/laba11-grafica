@@ -1,0 +1,51 @@
+object Form1: TForm1
+  Left = 250
+  Height = 550
+  Top = 150
+  Width = 740
+  Caption = 'Лабораторная №10. Вариант 1'
+  ClientHeight = 550
+  ClientWidth = 740
+  Position = poScreenCenter
+  OnCreate = FormCreate
+  object Button1: TButton
+    Left = 16
+    Height = 32
+    Top = 16
+    Width = 120
+    Caption = 'Тетраэдр'
+    OnClick = Button1Click
+    TabOrder = 0
+  end
+  object Button2: TButton
+    Left = 148
+    Height = 32
+    Top = 16
+    Width = 120
+    Caption = 'Октаэдр'
+    OnClick = Button2Click
+    TabOrder = 1
+  end
+  object RadioGroup1: TRadioGroup
+    Left = 285
+    Height = 58
+    Top = 3
+    Width = 415
+    Caption = 'Проекция'
+    Columns = 2
+    ItemIndex = 0
+    Items.Strings = (
+      'Ортогональная'
+      'Центральная'
+    )
+    OnClick = RadioGroup1Click
+    TabOrder = 2
+  end
+  object Image1: TImage
+    Left = 16
+    Height = 460
+    Top = 75
+    Width = 708
+    Stretch = False
+  end
+end
